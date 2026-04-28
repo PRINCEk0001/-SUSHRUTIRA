@@ -4,9 +4,9 @@ import { useToast } from './Toast';
 
 const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY || '';
 
-export default function ChatbotWidget({ systemPrompt = 'You are MediAI, a helpful AI assistant for a hospital management system. Be concise, professional, and helpful.', role = 'general' }) {
+export default function ChatbotWidget({ systemPrompt = 'You are SUSHRUTIRA, a helpful AI assistant for a hospital management system. Be concise, professional, and helpful.', role = 'general' }) {
   const [open, setOpen] = useState(false);
-  const [messages, setMessages] = useState([{ role: 'assistant', content: 'Hello! I\'m MediAI Assistant. How can I help you today?' }]);
+  const [messages, setMessages] = useState([{ role: 'assistant', content: 'Hello! I\'m SUSHRUTIRA Assistant. How can I help you today?' }]);
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);
   const bottomRef = useRef(null);
@@ -65,7 +65,7 @@ export default function ChatbotWidget({ systemPrompt = 'You are MediAI, a helpfu
               <span className="text-white text-xs font-bold">AI</span>
             </div>
             <div>
-              <p className="text-sm font-bold">MediAI Assistant</p>
+              <p className="text-sm font-bold">SUSHRUTIRA Assistant</p>
               <p className="text-[10px] text-green-500 font-bold">● Online</p>
             </div>
           </div>

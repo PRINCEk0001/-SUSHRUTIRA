@@ -227,7 +227,7 @@ function AIHealthTab() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ 
           contents, 
-          systemInstruction: { role: 'user', parts: [{ text: 'You are MediAI patient health assistant. Assess symptoms, provide guidance, and always recommend professional medical consultation for serious symptoms. Be concise and empathetic.' }] }
+          systemInstruction: { role: 'user', parts: [{ text: 'You are SUSHRUTIRA patient health assistant. Assess symptoms, provide guidance, and always recommend professional medical consultation for serious symptoms. Be concise and empathetic.' }] }
         }),
       });
       if (!res.ok) throw new Error('err');
@@ -356,7 +356,7 @@ export default function PatientPortal() {
       <header className="h-16 flex items-center justify-between px-4 bg-white/40 backdrop-blur-[24px] border-b border-white/75 flex-shrink-0">
         <div className="flex items-center gap-2">
           <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-blue-600 to-blue-400 flex items-center justify-center text-white font-bold">M</div>
-          <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-400" style={{ fontFamily: 'var(--font-heading)' }}>MediAI</span>
+          <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-400" style={{ fontFamily: 'var(--font-heading)' }}>SUSHRUTIRA</span>
         </div>
         <div className="flex items-center gap-2">
           <div className="neu-circle w-9 h-9 text-sm font-bold text-blue-600">{user?.avatar}</div>
@@ -376,7 +376,7 @@ export default function PatientPortal() {
           );
         })}
       </nav>
-      <ChatbotWidget role="patient" systemPrompt="You are MediAI patient assistant. Help patients with health questions, symptom assessment, appointment booking, and medicine information. Always recommend professional consultation for serious symptoms."/>
+      <ChatbotWidget role="patient" systemPrompt="You are SUSHRUTIRA patient assistant. Help patients with health questions, symptom assessment, appointment booking, and medicine information. Always recommend professional consultation for serious symptoms."/>
     </div>
   );
 }

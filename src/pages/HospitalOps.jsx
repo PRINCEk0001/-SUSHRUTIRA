@@ -345,7 +345,7 @@ export default function HospitalOps() {
           {content[active]}
         </main>
       </div>
-      <ChatbotWidget role="ops" systemPrompt="You are MediAI Operations assistant. Help with bed management, OT scheduling, staff coordination, pharmacy dispensing, and patient admissions."/>
+      <ChatbotWidget role="ops" systemPrompt="You are SUSHRUTIRA Operations assistant. Help with bed management, OT scheduling, staff coordination, pharmacy dispensing, and patient admissions."/>
     </div>
   );
 }

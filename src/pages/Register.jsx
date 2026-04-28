@@ -29,7 +29,7 @@ export default function Register() {
             <Activity size={32} className="text-white" />
           </div>
           <h1 className="text-2xl font-bold" style={{ fontFamily: 'var(--font-heading)' }}>Create Patient Account</h1>
-          <p className="text-slate-500 text-sm mt-1">Join MediAI — your health, managed smartly</p>
+          <p className="text-slate-500 text-sm mt-1">Join SUSHRUTIRA — your health, managed smartly</p>
         </div>
         <div className="glass p-8">
           <form onSubmit={handleSubmit} className="space-y-4">

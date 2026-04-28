@@ -43,7 +43,7 @@ export default function DevLogin() {
               <label className="text-sm font-medium text-slate-400 mb-1 block">Email</label>
               <input className="w-full px-4 py-3 rounded-xl text-white placeholder-slate-600 outline-none focus:ring-2 focus:ring-red-500"
                 style={{ background: 'rgba(255,255,255,0.07)', border: '1px solid rgba(255,255,255,0.1)' }}
-                type="email" placeholder="dev@mediai.com" value={email} onChange={e => setEmail(e.target.value)} required />
+                type="email" placeholder="dev@sushrutira.com" value={email} onChange={e => setEmail(e.target.value)} required />
             </div>
             <div className="relative">
               <label className="text-sm font-medium text-slate-400 mb-1 block">Secret Key</label>

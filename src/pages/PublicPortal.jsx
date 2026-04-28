@@ -49,7 +49,7 @@ export default function PublicPortal() {
       <header className="sticky top-0 z-40 h-16 flex items-center justify-between px-6 bg-white/40 backdrop-blur-[24px] border-b border-white/75">
         <div className="flex items-center gap-3">
           <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-600 to-blue-400 flex items-center justify-center text-white font-bold">M</div>
-          <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-400 text-xl" style={{ fontFamily: 'var(--font-heading)' }}>MediAI</span>
+          <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-400 text-xl" style={{ fontFamily: 'var(--font-heading)' }}>SUSHRUTIRA</span>
         </div>
         <div className="flex items-center gap-3">
           <Link to="/login" className="btn-ghost px-4 py-2 text-sm">Login</Link>
@@ -197,10 +197,10 @@ export default function PublicPortal() {
       </section>
 
       <footer className="text-center py-8 text-sm text-slate-400 border-t border-white/20">
-        <p>© 2024 MediAI — AI Hospital Management System · National Emergency: <strong>112</strong> · Ambulance: <strong>102</strong></p>
+        <p>© 2024 SUSHRUTIRA — AI Hospital Management System · National Emergency: <strong>112</strong> · Ambulance: <strong>102</strong></p>
       </footer>
 
-      <ChatbotWidget role="general" systemPrompt="You are MediAI public assistant. Help visitors find hospitals, check bed availability, compare medicine prices, and provide emergency guidance. No login required."/>
+      <ChatbotWidget role="general" systemPrompt="You are SUSHRUTIRA public assistant. Help visitors find hospitals, check bed availability, compare medicine prices, and provide emergency guidance. No login required."/>
     </div>
   );
 }

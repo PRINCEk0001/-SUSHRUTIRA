@@ -9,7 +9,7 @@ export function AuthProvider({ children }) {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    const stored = localStorage.getItem('mediai_user');
+    const stored = localStorage.getItem('sushrutira_user');
     if (stored) setUser(JSON.parse(stored));
     setLoading(false);
   }, []);
@@ -20,7 +20,7 @@ export function AuthProvider({ children }) {
       const u = { ...found };
       delete u.password;
       setUser(u);
-      localStorage.setItem('mediai_user', JSON.stringify(u));
+      localStorage.setItem('sushrutira_user', JSON.stringify(u));
       return { success: true, user: u };
     }
     return { success: false, error: 'Invalid credentials' };
@@ -28,7 +28,7 @@ export function AuthProvider({ children }) {
 
   const logout = () => {
     setUser(null);
-    localStorage.removeItem('mediai_user');
+    localStorage.removeItem('sushrutira_user');
   };
 
   return (

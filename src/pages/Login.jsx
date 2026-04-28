@@ -45,7 +45,7 @@ export default function Login() {
             <Activity size={32} className="text-white" />
           </div>
           <h1 className="text-3xl font-bold" style={{ fontFamily: 'var(--font-heading)' }}>
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-blue-400">MediAI</span>
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-blue-400">SUSHRUTIRA</span>
           </h1>
           <p className="text-slate-500 text-sm mt-1">AI Hospital Management System</p>
         </div>

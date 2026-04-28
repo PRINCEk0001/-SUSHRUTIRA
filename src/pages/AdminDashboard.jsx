@@ -366,11 +366,11 @@ function Billing() {
 
 function AuditLogs() {
   const logs = [
-    {action:'Hospital suspended',user:'dev@mediai.com',time:'2024-10-28 14:32',ip:'192.168.1.1'},
-    {action:'Crisis broadcast sent',user:'dev@mediai.com',time:'2024-10-28 14:15',ip:'192.168.1.1'},
-    {action:'New hospital approved',user:'dev@mediai.com',time:'2024-10-28 13:50',ip:'192.168.1.1'},
-    {action:'Medicine registry updated',user:'dev@mediai.com',time:'2024-10-28 12:30',ip:'192.168.1.1'},
-    {action:'User account created',user:'dev@mediai.com',time:'2024-10-28 11:45',ip:'192.168.1.1'},
+    {action:'Hospital suspended',user:'dev@sushrutira.com',time:'2024-10-28 14:32',ip:'192.168.1.1'},
+    {action:'Crisis broadcast sent',user:'dev@sushrutira.com',time:'2024-10-28 14:15',ip:'192.168.1.1'},
+    {action:'New hospital approved',user:'dev@sushrutira.com',time:'2024-10-28 13:50',ip:'192.168.1.1'},
+    {action:'Medicine registry updated',user:'dev@sushrutira.com',time:'2024-10-28 12:30',ip:'192.168.1.1'},
+    {action:'User account created',user:'dev@sushrutira.com',time:'2024-10-28 11:45',ip:'192.168.1.1'},
   ];
   return (
     <div className="glass overflow-hidden">
@@ -414,7 +414,7 @@ export default function AdminDashboard() {
         <div className="flex items-center gap-3 px-3 mb-6">
           <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-600 to-blue-400 flex items-center justify-center text-white font-bold text-lg">M</div>
           <div>
-            <p className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-400" style={{fontFamily:'var(--font-heading)'}}>MediAI</p>
+            <p className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-400" style={{fontFamily:'var(--font-heading)'}}>SUSHRUTIRA</p>
             <p className="text-[9px] uppercase tracking-widest text-slate-500 font-bold">Super Admin</p>
           </div>
         </div>
@@ -438,7 +438,7 @@ export default function AdminDashboard() {
           {sectionContent}
         </main>
       </div>
-      <ChatbotWidget role="admin" systemPrompt="You are MediAI Super Admin assistant. Help with hospital network management, crisis alerts, analytics, and administrative decisions."/>
+      <ChatbotWidget role="admin" systemPrompt="You are SUSHRUTIRA Super Admin assistant. Help with hospital network management, crisis alerts, analytics, and administrative decisions."/>
     </div>
   );
 }

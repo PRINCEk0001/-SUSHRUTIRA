@@ -137,7 +137,7 @@ function Dashboard() {
                           headers: { 'Content-Type': 'application/json' },
                           body: JSON.stringify({ 
                             contents: [{ role: 'user', parts: [{ text: `Generate action plan for: ${ins.msg}` }] }],
-                            systemInstruction: { role: 'user', parts: [{ text: 'You are MediAI Hospital Admin.' }] }
+                            systemInstruction: { role: 'user', parts: [{ text: 'You are SUSHRUTIRA Hospital Admin.' }] }
                           })
                         });
                         addToast(`Action plan generated!`, 'success');
@@ -317,7 +317,7 @@ export default function HospitalAdmin() {
         </div>
         {content[tab]}
       </main>
-      <ChatbotWidget role="admin" systemPrompt="You are MediAI Hospital Admin assistant for Apollo Hospital Delhi. Help with bed management, staff coordination, inventory, and OPD queue optimization."/>
+      <ChatbotWidget role="admin" systemPrompt="You are SUSHRUTIRA Hospital Admin assistant for Apollo Hospital Delhi. Help with bed management, staff coordination, inventory, and OPD queue optimization."/>
     </div>
   );
 }

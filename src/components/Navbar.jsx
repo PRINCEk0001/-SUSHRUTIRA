@@ -9,7 +9,7 @@ export default function Navbar({ title, onMenuClick }) {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
   const { addToast } = useToast();
-  const [dark, setDark] = useState(() => localStorage.getItem('mediai_dark') === 'true');
+  const [dark, setDark] = useState(() => localStorage.getItem('sushrutira_dark') === 'true');
   const [showNotifs, setShowNotifs] = useState(false);
   const [notifs, setNotifs] = useState(mockNotifs);
   const notifRef = useRef(null);
@@ -17,7 +17,7 @@ export default function Navbar({ title, onMenuClick }) {
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark);
-    localStorage.setItem('mediai_dark', dark);
+    localStorage.setItem('sushrutira_dark', dark);
   }, [dark]);
 
   useEffect(() => {
@@ -47,7 +47,7 @@ export default function Navbar({ title, onMenuClick }) {
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-blue-400 flex items-center justify-center text-white font-bold text-xl shadow-lg">M</div>
           <div>
-            <h1 className="font-['Clash_Display',sans-serif] text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-blue-400 leading-none">MediAI</h1>
+            <h1 className="font-['Clash_Display',sans-serif] text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-blue-400 leading-none">SUSHRUTIRA</h1>
             <p className="text-[10px] uppercase tracking-widest text-slate-500 font-bold">{title}</p>
           </div>
         </div>

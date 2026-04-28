@@ -3,7 +3,7 @@ export const DEMO_USERS = [
   { id: 2, email: 'staff@apollo.com', password: 'staff123', role: 'hospital_ops', name: 'Rajan Mehta', hospital: 'Apollo Hospital Delhi', avatar: 'RM' },
   { id: 3, email: 'patient@test.com', password: 'patient123', role: 'patient', name: 'Aditi Sharma', hospital: null, avatar: 'AS' },
   { id: 4, email: 'doctor@apollo.com', password: 'doctor123', role: 'hospital_ops', name: 'Dr. Vikram Singh', hospital: 'Apollo Hospital Delhi', avatar: 'VS' },
-  { id: 5, email: 'dev@mediai.com', password: 'DEV_SECRET_2024', role: 'super_admin', name: 'Dr. Alaric Chen', hospital: null, avatar: 'AC' },
+  { id: 5, email: 'dev@sushrutira.com', password: 'DEV_SECRET_2024', role: 'super_admin', name: 'Dr. Alaric Chen', hospital: null, avatar: 'AC' },
 ];
 
 export const hospitals = [
